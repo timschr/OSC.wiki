@@ -1,4 +1,4 @@
-[[images/OSC-logo.png]]
+[[images/OSC-logo.png=x250]]
 
 1. <a href="#what">Was ist OSC?</a>
 1. <a href="#purpose">Welche Probleme löst OSC</a>
