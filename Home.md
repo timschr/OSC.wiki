@@ -1,1 +1,4 @@
-Welcome to the OSC wiki!
+## Why should we care OSC?
+
+## How does it work?
+
