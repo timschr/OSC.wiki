@@ -1,1 +1,0 @@
-Recommendation for smooth start
