@@ -1,3 +1,5 @@
+[[assets/OSC-logo.png]]
+
 ## Why should we care OSC?
 
 ## How does OSC work?
