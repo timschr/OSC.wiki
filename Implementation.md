@@ -1,6 +1,3 @@
-# Quick Start
-Recommendation for smooth introduction to the topic
-
 # Implementation (Step-by-step guide)
 ## Implementation 1 on Hardware 1
 ## Implementation 2 on Hardware 1
