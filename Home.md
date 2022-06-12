@@ -9,7 +9,7 @@ Diese Repository soll eine gute Übersicht zum Thema Open Sound Control (OSC) bi
 
 Open Sound Control ist ein Netzwerkprotokoll für Echtzeit-Nachrichten zwischen Anwendungen und Hardware. Ursprünglich OSC wurde ursprünglich als Kommunikationsmethode für Echtzeit-Musikperformancen konzipiert und bildete so eine kabellose und flexible Alternative zu [MIDI](https://midi.org/specifications). OSC wird seither auch außerhalb der Audiotechnik eingesetzt. Mehr Informationen zur Entwicklung von OSC auf https://opensoundcontrol.stanford.edu.
 
-
+## Wie funktioniert OSC?
 
 
 
