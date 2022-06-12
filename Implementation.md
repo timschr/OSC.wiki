@@ -6,7 +6,7 @@
 
 #### Device: 
 * Arduino: [CNMAT](https://github.com/CNMAT/OSC )
-* Arduino: [ArduinoOSC](https://github.com/hideakitai/ArduinoOSC), http://hyperdramatik.net/mediawiki/index.php?title=OSC_between_Arduino_and_Processing
+* Arduino: [ArduinoOSC](https://github.com/hideakitai/ArduinoOSC)
 * C: [tinyosc](https://github.com/mhroth/tinyosc)
 
 ## Implementation (Step-by-step guide)
