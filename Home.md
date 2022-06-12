@@ -32,6 +32,8 @@ Eine OSC-Nachricht besteht aus einem OSC-Adressmuster, gefolgt von einem OSC-Typ
 * Folge von komma-getrennten OSC-Argumenten 
 
 Mehr Information besonders zu unterstützten Datentypen in [OSC Dokumentation](https://ccrma.stanford.edu/groups/osc/spec-1_0.html#osc-message-dispatching-and-pattern-matching)
+
+
 [[images/osc-msg-1.png]]
 
 
