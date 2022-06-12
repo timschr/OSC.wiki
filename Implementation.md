@@ -8,3 +8,5 @@ Recommendation for smooth introduction to the topic
 ## Implementation 2 on Hardware 2
 
 # Limitations and possibilities
+## Use case 1: IMU Sensor Daten übertragen?
+## Use case 2 Bilddaten übertragen?
