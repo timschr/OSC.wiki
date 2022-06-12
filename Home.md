@@ -11,7 +11,7 @@
 OpenSoundControl (OSC) ist ein Kommunikationsprotokoll für Echtzeit-Nachrichten zwischen Anwendungen und Hardware. Ursprünglich OSC wurde ursprünglich als latenzarme und flexible Kommunikationsmethode für Echtzeit-Musikperformancen konzipiert. 
 Mehr Informationen auf [offiziellen OSC Seite der Standort Universität](https://ccrma.stanford.edu/groups/osc/index.html).
 
-#### Welche Probleme löst OSC?
+## Welche Probleme löst OSC?
 
 
 <a name="purpose" />
