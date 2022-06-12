@@ -15,7 +15,7 @@ Open Sound Control ist ein Kodierungsformat für Echtzeit-Nachrichten zwischen A
  Mehr Informationen zur Entwicklung von OSC auf https://opensoundcontrol.stanford.edu.
 
 ## Wie funktioniert OSC?
-
+Open Sound Control wurde unabhängig vom Transportprotokoll entworfen, die meisten Anwendungen verwenden jedoch [UDP](https://www.ip-insider.de/was-ist-udp-user-datagram-protocol-a-789006/). Allerdings ist OSC auch über [TCP](https://www.ip-insider.de/was-ist-tcp-a-814290/) oder eine serielle Schnittstelle möglich. Die OSC-Nachrichten werden dementsprechend an die IP Adresse des Empfängers gesendet. Um bidirektionale Kommunikation zu ermöglichen, definiert jedes Gerät einen Input und einen Output Port. Dabei ist die Übertragungseinheit von OSC ist ein OSC-Paket. Jede Anwendung, die OSC-Pakete sendet, ist ein OSC-Client; jede Anwendung, die OSC-Pakete empfängt, ist ein OSC-Server.
 
 [[images/osc-schematic.png]]
 [[images/osc-msg.png]]
