@@ -1,9 +1,9 @@
 ## Introduction to OSC
 
-Device - Device
-Device - Computer
-Computer - Device
-Computer - Computer
+* Device - Device
+* Device - Computer
+* Computer - Device
+* Computer - Computer
 
 
 ## Existing Implementations
