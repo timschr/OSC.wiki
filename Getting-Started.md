@@ -1,1 +1,0 @@
-Hier sollen Empfehlungen formuliert werden, welche OSC-Implementation sich für welchen Anwendungsbereich eignet (genauere Beschreibungen der Use Cases folgt in [[Implementation]]). Besonders Fokus soll in dieser Sektion auf der am einfachsten umzusetzenden Implementation liegen, inklusive eines Quick Start Guides.
