@@ -30,6 +30,7 @@ Now we need to prepare the OSC Server on our PC to receive the messages:
 
 1. Run [imu_mouse.py](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/imu_mouse.py) python script
 2. It may need to allow the control of the mouse in the system preferences
+
 If every thing works out fine, you see the imu sensor values flying over the python console and you can control the mouse with the IMU, like in the video below.
 
 ##### Possible Problems:
