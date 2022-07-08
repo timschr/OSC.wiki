@@ -16,7 +16,9 @@ Now we can prepare the software:
 1. Download [ArduinoOSC from Github](https://github.com/hideakitai/ArduinoOSC), Click Code > Download ZIP
 2. Unpack ZIP and rename folder from ArduinoOSC-master to ArduinoOSC
 3. Move ArduinoOSC folder into your ../Arduino/libraries folder and restart the Arduino IDE
-4. Open the [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino) file and try to understand it, it is well documented
+4. Open the [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino) file and try to understand it, it is well documented. Please insert the Wifi credentials and the IP address of your computer. How do I find the IP address:
+* Windows: https://support.microsoft.com/en-gb/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9
+* Mac: https://kb.wisc.edu/helpdesk/page.php?id=6526
 5. Choose the ESP32 Board and upload the sketch
 ##### Possible Problems:
 1. You have never worked with ESP32 board before and cannot find the ESP32 in the Board selector. Follow the instruction here: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
