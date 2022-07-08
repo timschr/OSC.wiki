@@ -9,14 +9,20 @@
 * C: [tinyosc](https://github.com/mhroth/tinyosc)
 
 ## Implementation (Step-by-step guide)
-#### Arduino OSC on ESP32
+#### Arduino OSC on ESP32: Use Case 1 - IMU Mouse
+First we prepare the ESP32 to send sensor data from the IMU. First we need to wire up the I2C connection, like described here:  https://github.com/hanyazou/BMI160-Arduino#i2c-mode. This can very depending on the IMU you got, in my case it is the BMI160.
+
+Now we can prepare the software:
 1. Download [ArduinoOSC from Github](https://github.com/hideakitai/ArduinoOSC), Click Code > Download ZIP
 2. Unpack ZIP and rename folder from ArduinoOSC-master to ArduinoOSC
 3. Move ArduinoOSC folder into your ../Arduino/libraries folder and restart the Arduino IDE
-4. Open the [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino) file, choose the ESP32 board and upload the sketch
+4. Open the [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino) file and try to understand it, it is well documented
+5. Choose the ESP32 Board and upload the sketch
 ##### Possible Problems:
 1. You have never worked with ESP32 board before and cannot find the ESP32 in the Board selector. Follow the instruction here: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 2. You get the compilation error "exec: "python": executable file not found in $PATH, Error compiling for the board ESP32C3 Dev Module". Your local Python path is still on Python 2 not 3. Solution described in: https://forum.arduino.cc/t/mac-os-update-killed-esp32-sketch/969580/9.
+
+Now we need to prepare the OSC Server on our PC to receive the messages:
 
 ## Limitations and possibilities
 #### Use case 1: IMU Sensor Daten übertragen?
