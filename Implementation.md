@@ -9,7 +9,8 @@
 * C: [tinyosc](https://github.com/mhroth/tinyosc)
 
 ## Implementation (Step-by-step guide)
-#### Arduino OSC on ESP32: Use Case 1 - IMU Mouse
+### Use Case 1 - IMU Mouse
+#### Arduino OSC on ESP32
 First we prepare the ESP32 to send sensor data from the IMU. First we need to wire up the I2C connection, like described here:  https://github.com/hanyazou/BMI160-Arduino#i2c-mode. This can very depending on the IMU you got, in my case it is the BMI160.
 
 Now we can prepare the software:
@@ -25,6 +26,26 @@ Now we can prepare the software:
 2. You get the compilation error "exec: "python": executable file not found in $PATH, Error compiling for the board ESP32C3 Dev Module". Your local Python path is still on Python 2 not 3. Solution described in: https://forum.arduino.cc/t/mac-os-update-killed-esp32-sketch/969580/9.
 
 Now we need to prepare the OSC Server on our PC to receive the messages:
+#### Python OSC Server with mouse control
+
+1. Run [imu_mouse.py](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/imu_mouse.py) python script
+2. It may need to allow the control of the mouse in the system preferences
+If every thing works out fine, you see the imu sensor values flying over the python console and you can control the mouse with the IMU, like in the video below.
+
+##### Possible Problems:
+1. You don't see any numbers, just "Server running on "...."". That means you do not receive any OSC messages.
+* check the serial console of the ESP32 if it works fine, also check if you got the same IP and Port in both files
+2. All values are zeros: The sensor is not working properly. Check your I2C connection and wiring.
+
+
+
+
+
+
+![](https://github.com/timschr/OSC/blob/develop/assets/imu_mouse.gif)
+
+
+
 
 ## Limitations and possibilities
 #### Use case 1: IMU Sensor Daten übertragen?
