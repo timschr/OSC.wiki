@@ -13,6 +13,8 @@
 #### Arduino OSC on ESP32
 Cabeling:
 ESP32 <--> IMU 
+
+Noch zu überarbeiten:
 - 3.3V <--> 3.3V 
 - GND <--> GND 
 - GPIO5 <--> SCK 
