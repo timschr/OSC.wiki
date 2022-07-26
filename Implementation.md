@@ -12,11 +12,11 @@
 ### Use Case 1 - IMU Mouse
 #### Arduino OSC on ESP32
 Cabeling:
-ESP32 <--> IMU \n
-3.3V <--> 3.3V \n
-GND <--> GND \n
-GPIO5 <--> SCK \n
-GPIO6 <--> SDA \n
+ESP32 <--> IMU 
+- 3.3V <--> 3.3V 
+- GND <--> GND 
+- GPIO5 <--> SCK 
+- GPIO6 <--> SDA
 
 
 First we prepare the ESP32 to send sensor data from the IMU. First we need to wire up the I2C connection, like described here:  https://github.com/hanyazou/BMI160-Arduino#i2c-mode. This can very depending on the IMU you got, in my case it is the BMI160.
