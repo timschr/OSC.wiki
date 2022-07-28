@@ -30,7 +30,7 @@ Sende mit dem ESP32 über OSC ein "Hello World" an deinen Computer.
 #### Mögliche Probleme:
 * Ich sehe kein "Hello World" -> Überprüfe ob sowohl, dass Python Skript als auch der ESP32 richtig laufen und ob in beide files deine IP Adresse angegeben ist.
 
-### Use Case 2: Hello World mit Counter
+## Use Case 2: Hello World mit Counter
 Sende mit dem ESP32 über OSC ein "Hello World + COUNTER" an deinen Computer. Dabei ist COUNTER eine hochzählende Zahl, also "Hello World 1", "Hello World 2", usw...
 Jetzt bist du dran, versuche einen Counter hinzuzufügen. Falls es zu schwierig wird, kannst du dich natürlich jederzeit hier inspierieren lassen: [hello_world_with_counter.ino](https://github.com/timschr/OSC/blob/main/hello_world_with_counter/hello_world_with_counter.ino)
 
