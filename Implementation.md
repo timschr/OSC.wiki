@@ -20,7 +20,7 @@
 * python-osc kann nicht gefunden werden -> In der Konsole eingeben "pip install python-osc"
 
 
-### Aufgabe 1: Hello World (Einstieg)
+## Aufgabe 1: Hello World (Einstieg)
 Sende mit dem ESP32 über OSC ein "Hello World" an deinen Computer.
 1. Öffne die Datei [hello_world.ino](https://github.com/timschr/OSC/blob/main/hello_world/hello_world.ino) und versuche, sie zu verstehen, sie ist gut dokumentiert.
 2. Trage den Wifi Namen, das Wifi Passwort und die gleiche IP Adresse, wie schon ins Python Skript ein.
@@ -39,18 +39,21 @@ Jetzt bist du dran, versuche einen Counter hinzuzufügen. Falls es zu schwierig 
 * Überlege wie du den Counter an das "Hello World" anhängen kannst.
 * Google oder einfach fragen funktioniert meistens ;)
 
-### Aufgabe 2: Chat
+## Aufgabe 3: Chat
 Jetzt wo wir warm sind, wird es erst richtig spannend. Sende mit dem ESP32 über OSC eine Nachricht an deinen Computer, die du über die Serielle Schnittstelle des ESP32 eingegeben hast. Falls es zu schwierig wird oder du einfach nur mit deinem Nachbar chatten möchtest: [hello_world_with_counter.ino](https://github.com/timschr/OSC/blob/main/hello_world_with_counter/hello_world_with_counter.ino)
 
 #### Tipps:
 * Überlege dir wie du Nachrichten in die Serielle Konsole eingeben kannst.
 * Überlege dir wie du eine Nachricht senden kannst, wenn eine Nachricht eingegen wurde.
 
-### Aufgabe 3: Chatte mit deinem Nachbar
+## Aufgabe 4: Chatte mit deinem Nachbar
 Überlegt zusammen, wie ihr einander Nachrichten schicken könnt.
 
+#### Tipps:
+* Überlege dir an welche IP Adressen ihr eure Nachrichten jeweils schicken müsst.
+* Es ist hilfreich die Fenster Python Konsole und den Seriellen Monitor des ESP32 nebeneinander zu haben.
 
-### Use case (zusätzlich) - IMU Maus
+## Use case (zusätzlich) - IMU Maus
 Sensordaten werden über den ESP32 so übertragen, dass er wie eine Computermaus funktioniert. Zu diesem Zweck wird eine Interial Measurement Unit an den ESP32 angeschlossen. Mit OSC werden die Sensordaten an einen OSC-Server auf dem PC gesendet, der gesteuert werden soll.
 
 Zuerst bereiten wir den ESP32 darauf vor, Sensordaten von der IMU zu senden. Zuerst müssen wir die I2C-Verbindung verdrahten, wie hier beschrieben: https://github.com/hanyazou/BMI160-Arduino#i2c-mode. Dies kann je nach IMU sehr unterschiedlich sein, in meinem Fall ist es die BMI160.
