@@ -1,5 +1,5 @@
 
-### Vorraussetzungen: 
+### Voraussetzungen: 
 * Python Library: [python-osc](https://pypi.org/project/python-osc/)
 * Arduino Library: [ArduinoOSC](https://github.com/hideakitai/ArduinoOSC)
 * Hardware: [ESP32](https://www.espressif.com/en/products/modules/esp32)
@@ -8,8 +8,8 @@
 1. Suche im Arduino Library Manager nach der "Arduino OSC" Bibliothek und installiere sie. Danach muss die Arduino IDE neu gestartet werden.
 2. Öffne das Python-Skript [python_osc_server.py](https://github.com/timschr/OSC/blob/main/python_osc_server.py)
 3. Trage im Code deine IP Adresse ein.
-4. OSC Server auf PC starten, indem du das Python Skript ausführst.
-5. Wenn alles klappt sollte auf der Konsole "Serving on (DEINE_IP_ADRESSE, 5005)" auftauchen.
+4. Starte den OSC Server auf dem PC, indem du das Python Skript ausführst.
+5. Wenn alles klappt, sollte auf der Konsole "Serving on (DEINE_IP_ADRESSE, 5005)" auftauchen.
 
 #### Wie kann ich die IP-Adresse herausfinden?
 * Windows: https://support.microsoft.com/en-gb/windows/find-your-ip-address-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9
