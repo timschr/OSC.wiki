@@ -30,13 +30,13 @@ Sende mit dem ESP32 über OSC ein "Hello World" an deinen Computer.
 #### Mögliche Probleme:
 * Ich sehe kein "Hello World" -> Überprüfe ob sowohl das Python Skript als auch der ESP32 richtig laufen und ob in beiden Files deine IP Adresse angegeben ist.
 
-## Use Case 2: Hello World mit Counter
+## Aufgabe 2: Hello World mit Counter
 Sende mit dem ESP32 über OSC ein "Hello World + COUNTER" an deinen Computer. Dabei ist COUNTER eine hochzählende Zahl, also "Hello World 1", "Hello World 2", usw...
 Jetzt bist du dran, versuche einen Counter hinzuzufügen. Falls es zu schwierig wird, kannst du dich natürlich jederzeit hier inspierieren lassen: [hello_world_with_counter.ino](https://github.com/timschr/OSC/blob/main/hello_world_with_counter/hello_world_with_counter.ino) Falls dir das zu langweilig ist, dann lege am besten gleich mit dem Chat los :)
 
 #### Tipps:
-* Überlege wie du einen Counter hochzählen kannst.
-* Überlege wie du den Counter an das "Hello World" anhängen kannst.
+* Überlege dir wie du einen Counter hochzählen kannst.
+* Überlege dir wie du den Counter an das "Hello World" anhängen kannst.
 * Google oder einfach fragen funktioniert meistens ;)
 
 ## Aufgabe 3: Chat
@@ -44,10 +44,10 @@ Jetzt wo wir warm sind, wird es erst richtig spannend. Sende mit dem ESP32 über
 
 #### Tipps:
 * Überlege dir wie du Nachrichten in die Serielle Konsole eingeben kannst.
-* Überlege dir wie du eine Nachricht senden kannst, wenn eine Nachricht eingegen wurde.
+* Überlege dir wie du eine Nachricht senden kannst, wenn eine Nachricht eingegeben wurde.
 
 ## Aufgabe 4: Chatte mit deinem Nachbar
-Überlegt zusammen, wie ihr einander Nachrichten schicken könnt.
+Überlegt zusammen wie ihr einander Nachrichten schicken könnt.
 
 #### Tipps:
 * Überlege dir an welche IP Adressen ihr eure Nachrichten jeweils schicken müsst.
@@ -61,15 +61,15 @@ Zuerst bereiten wir den ESP32 darauf vor, Sensordaten von der IMU zu senden. Zue
 Nun können wir die Software vorbereiten:
 
 1. Öffne die Datei [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino). Bitte gebe die Wifi-Anmeldeinformationen und die IP-Adresse deines Computers ein. 
-2. Wählen Sie das ESP32 Board und laden Sie den Sketch hoch
+2. Wähle den ESP32 Board und lade den Sketch hoch
 3. Starte das Python-Skript [python_osc_maus.py](https://github.com/timschr/OSC/blob/main/python_osc_maus.py)
 4. Eventuell muss die Steuerung der Maus in den Systemeinstellungen erlaubt werden
 
 Wenn alles klappt, sieht man die IMU-Sensorwerte über die Python-Konsole fliegen und man kann die Maus mit der IMU steuern, wie im Video unten.
 
 ##### Mögliche Probleme:
-1. Sie sehen keine Zahlen, nur "Server läuft auf "...."". Das bedeutet, dass Sie keine OSC-Nachrichten erhalten.
-* Überprüfen Sie die serielle Konsole des ESP32, ob sie einwandfrei funktioniert, und ob Sie in beiden Dateien die gleiche IP und den gleichen Port angegeben haben.
-2. Alle Werte sind Nullen: Der Sensor funktioniert nicht richtig. Überprüfen Sie Ihre I2C-Verbindung und Verkabelung.
+1. Du siehst keine Zahlen, nur "Server läuft auf "...."". Das bedeutet, dass du keine OSC-Nachrichten erhälst.
+* Überprüfe die serielle Konsole des ESP32, ob sie einwandfrei funktioniert, und ob du in beiden Dateien die gleiche IP und den gleichen Port angegeben hast.
+2. Alle Werte sind Nullen: Der Sensor funktioniert nicht richtig. Überprüfe die I2C-Verbindung und Verkabelung.
 
 ![](https://github.com/timschr/OSC/blob/develop/assets/imu_mouse.gif)
