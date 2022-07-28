@@ -22,17 +22,17 @@
 
 ## Aufgabe 1: Hello World (Einstieg)
 Sende mit dem ESP32 über OSC ein "Hello World" an deinen Computer.
-1. Öffne die Datei [hello_world.ino](https://github.com/timschr/OSC/blob/main/hello_world/hello_world.ino) und versuche, sie zu verstehen, sie ist gut dokumentiert.
+1. Öffne die Datei [hello_world.ino](https://github.com/timschr/OSC/blob/main/hello_world/hello_world.ino) und schaue es dir an.
 2. Trage den Wifi Namen, das Wifi Passwort und die gleiche IP Adresse, wie schon ins Python Skript ein.
 3. Jetzt kompiliere die Datei und lade sie auf den ESP32.
-4. Wenn alles klappt sollte in der Python KOnsole alle 5s ein neues "Hello World" auftauchen.
+4. Wenn alles klappt sollte in der Python Konsole alle 5s ein neues "Hello World" auftauchen.
 
 #### Mögliche Probleme:
-* Ich sehe kein "Hello World" -> Überprüfe ob sowohl, dass Python Skript als auch der ESP32 richtig laufen und ob in beide files deine IP Adresse angegeben ist.
+* Ich sehe kein "Hello World" -> Überprüfe ob sowohl das Python Skript als auch der ESP32 richtig laufen und ob in beiden Files deine IP Adresse angegeben ist.
 
 ## Use Case 2: Hello World mit Counter
 Sende mit dem ESP32 über OSC ein "Hello World + COUNTER" an deinen Computer. Dabei ist COUNTER eine hochzählende Zahl, also "Hello World 1", "Hello World 2", usw...
-Jetzt bist du dran, versuche einen Counter hinzuzufügen. Falls es zu schwierig wird, kannst du dich natürlich jederzeit hier inspierieren lassen: [hello_world_with_counter.ino](https://github.com/timschr/OSC/blob/main/hello_world_with_counter/hello_world_with_counter.ino)
+Jetzt bist du dran, versuche einen Counter hinzuzufügen. Falls es zu schwierig wird, kannst du dich natürlich jederzeit hier inspierieren lassen: [hello_world_with_counter.ino](https://github.com/timschr/OSC/blob/main/hello_world_with_counter/hello_world_with_counter.ino) Falls dir das zu langweilig ist, dann lege am besten gleich mit dem Chat los :)
 
 #### Tipps:
 * Überlege wie du einen Counter hochzählen kannst.
