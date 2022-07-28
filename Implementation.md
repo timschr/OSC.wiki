@@ -72,4 +72,4 @@ Wenn alles klappt, sieht man die IMU-Sensorwerte über die Python-Konsole fliege
 * Überprüfe die serielle Konsole des ESP32, ob sie einwandfrei funktioniert, und ob du in beiden Dateien die gleiche IP und den gleichen Port angegeben hast.
 2. Alle Werte sind Nullen: Der Sensor funktioniert nicht richtig. Überprüfe die I2C-Verbindung und Verkabelung.
 
-![](https://github.com/timschr/OSC/blob/develop/assets/imu_mouse.gif)
+![](https://github.com/timschr/OSC/blob/main/assets/imu_mouse.gif)
