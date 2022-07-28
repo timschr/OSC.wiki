@@ -53,33 +53,14 @@ Jetzt wo wir warm sind, wird es erst richtig spannend. Sende mit dem ESP32 über
 ### Use case (zusätzlich) - IMU Maus
 Sensordaten werden über den ESP32 so übertragen, dass er wie eine Computermaus funktioniert. Zu diesem Zweck wird eine Interial Measurement Unit an den ESP32 angeschlossen. Mit OSC werden die Sensordaten an einen OSC-Server auf dem PC gesendet, der gesteuert werden soll.
 
-Verkabelung:
-ESP32 <--> IMU 
-
-Noch zu überarbeiten:
-- 3.3V <--> 3.3V 
-- GND <--> GND 
-- GPIO5 <--> SCK 
-- GPIO6 <--> SDA
-
-
 Zuerst bereiten wir den ESP32 darauf vor, Sensordaten von der IMU zu senden. Zuerst müssen wir die I2C-Verbindung verdrahten, wie hier beschrieben: https://github.com/hanyazou/BMI160-Arduino#i2c-mode. Dies kann je nach IMU sehr unterschiedlich sein, in meinem Fall ist es die BMI160.
 
 Nun können wir die Software vorbereiten:
 
-2. Öffnen Sie die Datei [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino) und versuchen Sie, sie zu verstehen, es ist gut dokumentiert. Bitte geben Sie die Wifi-Anmeldeinformationen und die IP-Adresse Ihres Computers ein. 
-3. Wählen Sie das ESP32 Board und laden Sie den Sketch hoch
-
-##### Mögliche Probleme:
-1. Sie haben noch nie mit einem ESP32-Board gearbeitet und können das ESP32-Board nicht in der Board-Auswahl finden. Folgen Sie der Anleitung hier: https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
-2. Sie erhalten den Kompilierungsfehler "exec: "python": ausführbare Datei nicht in $PATH gefunden, Fehler beim Kompilieren für das Board ESP32C3 Dev Module". Ihr lokaler Python-Pfad ist immer noch auf Python 2 und nicht 3. Die Lösung ist beschrieben in: https://forum.arduino.cc/t/mac-os-update-killed-esp32-sketch/969580/9.
-
-Nun müssen wir den OSC Server auf unserem PC vorbereiten, um die Nachrichten zu empfangen:
-
-#### Python OSC Server mit Maussteuerung
-
-1. Starten Sie das Python-Skript [imu_mouse.py](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/imu_mouse.py)
-2. Eventuell muss die Steuerung der Maus in den Systemeinstellungen erlaubt werden
+1. Öffne die Datei [esp32_imu_mouse.ino](https://github.com/timschr/OSC/blob/main/use_case_imu_mouse/esp32_imu_mouse/esp32_imu_mouse.ino). Bitte gebe die Wifi-Anmeldeinformationen und die IP-Adresse deines Computers ein. 
+2. Wählen Sie das ESP32 Board und laden Sie den Sketch hoch
+3. Starte das Python-Skript [python_osc_maus.py](https://github.com/timschr/OSC/blob/main/python_osc_maus.py)
+4. Eventuell muss die Steuerung der Maus in den Systemeinstellungen erlaubt werden
 
 Wenn alles klappt, sieht man die IMU-Sensorwerte über die Python-Konsole fliegen und man kann die Maus mit der IMU steuern, wie im Video unten.
 
