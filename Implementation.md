@@ -4,6 +4,15 @@
 * Arduino Library: [ArduinoOSC](https://github.com/hideakitai/ArduinoOSC)
 * Hardware: [ESP32](https://www.espressif.com/en/products/modules/esp32)
 
+
+### Wichtige Links:
+https://code.visualstudio.com/docs/python/python-tutorial
+
+https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-mac-and-linux-instructions/
+
+
 ### Vorbereitung:
 1. Suche im Arduino Library Manager nach der "Arduino OSC" Bibliothek und installiere sie. Danach muss die Arduino IDE neu gestartet werden.
 2. Öffne das Python-Skript [python_osc_server.py](https://github.com/timschr/OSC/blob/main/python_osc_server.py)
